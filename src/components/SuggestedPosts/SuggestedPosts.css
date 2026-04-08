@@ -1,0 +1,54 @@
+.icon-suggest {
+  width: 48px;
+  height: 48px;
+  background: rgba(249, 115, 22, 0.1);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.suggest-card {
+  background: #111111;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  transition: all 0.5s;
+}
+.suggest-card:hover {
+  border-color: rgba(249, 115, 22, 0.3);
+}
+
+.suggest-img {
+  height: 200px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+.img-hover {
+  transition: transform 0.7s;
+}
+.suggest-card:hover .img-hover {
+  transform: scale(1.1);
+}
+
+.overlay-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #111111, transparent);
+}
+
+.suggest-title {
+  transition: color 0.3s;
+  color: white;
+}
+.suggest-card:hover .suggest-title {
+  color: #f97316;
+}
+
+.group-hover-arrow {
+  transition: transform 0.3s;
+}
+.group:hover .group-hover-arrow {
+  transform: translateX(-4px);
+}

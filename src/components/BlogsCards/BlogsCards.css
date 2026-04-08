@@ -1,0 +1,66 @@
+.blog-card {
+    background-color: #161616;
+    border: 1px solid #262626;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.view-style {
+    background-color: #161616;
+    border: 1px solid #262626;
+}
+
+.bg-orange {
+    background-color: #f97316;
+}
+
+
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(249, 115, 22, 0.3);
+}
+
+
+.blog-card:hover .overlay {
+    opacity: 1;
+}
+
+.category-badge {
+    background-color: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(4px);
+    color: #fff;
+    font-size: 0.75rem;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 4px 10px;
+}
+
+.hover-orange{
+    color: white ;
+} 
+
+.blog-card:hover .hover-orange {
+    color: #f97316;
+    transition: color 0.3s ease;
+}
+.avatar-img{
+    width: 40px;
+    height: 40px;
+}
+
+.arrow-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(249, 115, 22, 0.1);
+    border: 1px solid rgba(249, 115, 22, 0.2);
+    color: #f97316;
+    transition: all 0.3s ease;
+}
+
+.blog-card:hover .arrow-btn {
+    background-color: #f97316;
+    color: #fff;
+    border-color: transparent;
+}

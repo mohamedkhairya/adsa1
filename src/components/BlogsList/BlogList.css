@@ -1,0 +1,43 @@
+.list-card {
+    background-color: #161616;
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+}
+
+.list-card:hover {
+    border-color: rgba(249, 115, 22, 0.3);
+}
+
+.list-img {
+    height: 200px;
+    transition: transform 0.5s ease;
+}
+
+.list-card:hover .list-img {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to left, rgba(22, 22, 22, 0.5), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.list-card:hover .overlay {
+    opacity: 1;
+}
+
+.category-badge {
+    background-color: rgba(249, 115, 22, 0.1);
+    color: #f97316;
+    font-size: 0.75rem;
+    border: 1px solid rgba(249, 115, 22, 0.2);
+    border-radius: 20px;
+    padding: 4px 10px;
+}
+
+.list-card:hover .hover-orange{
+    color: #f97316;
+}

@@ -1,0 +1,33 @@
+.bg-choosen-blog {
+    background-color: #0a0a0a;
+}
+
+.bg-gradient-side {
+    width: 33.3333%;
+    background: linear-gradient(to left,
+            rgba(249, 115, 22, 0.05),
+            transparent);
+}
+
+
+.show-all-posts {
+    padding: 10px;
+    background-image: linear-gradient(to right, #f97316, #ea580c);
+
+}
+
+.show-all-posts i {
+    transition: all .4s;
+    -webkit-transition: all .4s;
+    -moz-transition: all .4s;
+    -ms-transition: all .4s;
+    -o-transition: all .4s;
+}
+
+.show-all-posts:hover i {
+    transform: translateX(-4px);
+    -webkit-transform: translateX(-4px);
+    -moz-transform: translateX(-4px);
+    -ms-transform: translateX(-4px);
+    -o-transform: translateX(-4px);
+}

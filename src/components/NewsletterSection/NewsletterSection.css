@@ -1,0 +1,105 @@
+.newsletter-section {
+    background-color: #0a0a0a;
+}
+
+/* glow */
+.newsletter-glow {
+    width: 600px;
+    height: 300px;
+    background-color: rgba(249, 115, 22, 0.1);
+    border-radius: 50%;
+    filter: blur(80px);
+}
+
+/* card */
+.newsletter-card {
+    max-width: 900px;
+    background-color: #161616;
+    border: 1px solid #262626;
+    border-radius: 24px;
+    padding: 3rem 2rem;
+}
+
+/* icon */
+.newsletter-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    border-radius: 16px;
+    color: white;
+    font-size: 28px;
+}
+
+/* title */
+.newsletter-title {
+    font-weight: 700;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, #f97316, #ea580c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* description */
+.newsletter-desc {
+    color: #a3a3a3;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+
+.newsletter-input {
+    background-color: #0a0a0a;
+    border: 1px solid #262626;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 12px;
+    flex-grow: 1;
+}
+
+.newsletter-input::placeholder {
+    color: #737373;
+}
+
+.newsletter-input:focus {
+    border-color: rgba(249, 115, 22, 0.5);
+    box-shadow: none;
+}
+
+/* button */
+.newsletter-btn {
+    padding: 16px 20px;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 16px;
+    border: none;
+    background: linear-gradient(to right, #f97316, #ea580c);
+    transition: all 0.3s ease;
+}
+
+.newsletter-btn:hover {
+    background: linear-gradient(to right, #ea580c, #c2410c);
+    color: white;
+}
+
+/* footer */
+.newsletter-footer {
+    color: #737373;
+    font-size: 0.9rem;
+}
+
+.dot-separator {
+    color: #262626;
+}
+
+/* avatars */
+.avatars img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #161616;
+    margin-left: -8px;
+}

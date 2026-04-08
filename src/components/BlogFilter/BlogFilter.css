@@ -1,0 +1,43 @@
+.btn-dark {
+    background-color: #161616;
+    color: #9ca3af;
+    border: 1px solid #262626;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+.btn-dark:hover {
+    border-color: rgb(255, 106, 0);
+    color: #fff;
+}
+
+.filter-section {
+    background-color: #0a0a0a;
+    top: 0px;
+
+    z-index: 999;
+    border-color: #262626;
+}
+
+.input-dark {
+    background: #161616;
+    border: 1px solid #262626;
+    outline-style: none;
+    color: white;
+}
+
+.btn-dark.active {
+    background: linear-gradient(to right, #f97316, #ea580c);
+    color: #fff;
+    transition: all 0.3s ease;
+    border: transparent;
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    color: #9ca3af;
+
+}

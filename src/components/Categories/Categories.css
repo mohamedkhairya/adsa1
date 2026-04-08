@@ -1,0 +1,81 @@
+.category-card {
+    background-color: #161616;
+    border: 2px solid #262626;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 165, 0, 0.3);
+
+}
+
+.category-hover-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom right, #ff7f50, #ffd700);
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.category-card:hover .category-hover-bg {
+    opacity: 1;
+}
+
+.category-icon-box {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 165, 0, 0.1);
+
+    border: 1px solid rgba(255, 165, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.category-icon-box i {
+    font-size: 20px;
+    color: #ff8c00;
+    transition: color 0.3s ease;
+}
+
+.category-card:hover .category-icon-box {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: transparent;
+}
+
+.category-card:hover .category-icon-box i {
+    color: #ffffff;
+}
+
+
+.category-arrow {
+    top: 10px;
+    left: 20px;
+    width: 32px;
+    height: 32px;
+    background-color: #262626;
+    opacity: 0;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.category-arrow i {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+
+.category-card:hover .category-arrow {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.2);
+}
